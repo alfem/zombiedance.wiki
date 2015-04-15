@@ -34,9 +34,9 @@ When a zombie is completely out of the ground (like the one below) you get injur
 
 Use your dance mat to step on zombies.
 
-Press <ESC> to quit game (anytime).
+Press **ESC** to quit game (anytime).
 
-Press <Spacebar> (in the scoreboard screen) to restart.
+Press **Spacebar** (in the scoreboard screen) to restart.
 
 (TO-DO: control de menu using the dancemat instead of keyboard)
 
