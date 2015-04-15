@@ -52,14 +52,18 @@ Connect your dancemat (or a joystick, if just want to test the game)
 Uncompress the tar.gz file in a folder, and run zombie-dance.
 
 Wait for the zombies and jump!
-A little bit of hacking
+
+
+## A little bit of hacking
 
 This game is free (as in freedom) software, so feel free to change everything.
 
 Edit Gui.py to change the game background, or the zombies graphics. You can take a photo of your boss, your ex-wife, or your dog and have a great time stepping on them :-)
 
 I don't know if every mat works like mine. If yours have a different key layout, change the array self.keymap in Gui.py. You can change it to use a joystick instead of a dance mat (for debugging purposes).
-License
+
+
+## License
 
 Zombie Dance is licensed under a GPL3.
 
