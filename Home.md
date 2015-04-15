@@ -43,9 +43,9 @@ Press **Spacebar** (in the scoreboard screen) to restart.
 
 ## Download and Installation
 
-[Download the latest version.](https://github.com/alfem/zombiedance/archive/master.zip).
+[Download the latest version.](https://github.com/alfem/zombiedance/archive/master.zip)
 
-Install pygame package from your favourite linux distribution.
+Install Pygame package from your favourite linux distribution.
 
 Connect your dancemat (or a joystick, if just want to test the game)
 
