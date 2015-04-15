@@ -38,7 +38,7 @@ Press <ESC> to quit game (anytime).
 
 Press <Spacebar> (in the scoreboard screen) to restart.
 
-(TO DO: use the dancemat instead of keyboard)
+(TO-DO: control de menu using the dancemat instead of keyboard)
 
 
 ## Download and Installation
